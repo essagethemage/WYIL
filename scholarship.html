@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    
+    <title>୨ৎ WYIL </title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+
+
+</head>
+<body>
+    <nav class = "navbar">
+        <a href = "" class="logo"> 
+            <img src="assets/logo.png"> </a>
+            <button class="menu" onclick="toggleMenu()">☰</button>
+    
+        <ul class ="nav-list" id="navList">
+            <li><a href= "main.html">Welcome</a></li>
+            <li><a href= "scholarship.html">Scholarships</a></li>
+            <li><a href= "internship.html">Internships</a></li>
+            <li><a href= "resources.html">Resources</a></li>
+        </ul>
+
+    </nav>
+
+    </header>
+
+    
+</body>
+
+ <main class="directory">
+
+        <section class="directory-intro">
+
+            <div class="directory-banner">
+                <h1>Scholarships</h1>
+
+                <p>
+                    Explore our database of scholarship below. These scholarships are there to help you fund your journey into the legal field, hence take advantage of them! 
+        
+                </p>
+            </div>
+
+        </section>
+
+
+
+        <section class="directory-filters">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Start searching..."
+            >
+
+            <div class="filter-options">
+
+
+                <select id="grade">
+                    <option value="All">All Grade Levels</option>
+                    <option value="Middle School">Middle School</option>
+                    <option value="9th Grade">9th Grade</option>
+                    <option value="10th Grade">10th Grade</option>
+                    <option value="11th Grade">11th Grade</option>
+                    <option value="12th Grade">12th Grade</option>
+                    <option value="Undergraduate">Undergraduate</option>
+                    <option value="Graduate">Graduate</option>
+                </select>
+
+
+
+                <select id="status">
+                    <option value="All">All Statuses</option>
+                    <option value="Open">Open</option>
+                    <option value="Closing Soon">Closing Soon</option>
+                    <option value="Upcoming">Upcoming</option>
+                    <option value="Closed">Closed</option>
+                </select>
+
+
+                <select id="country">
+                    <option value="All">All Countries</option>
+                    <option value="United States">United States</option>
+                    <option value="Canada">Canada</option>
+                    <option value="United Kingdom">United Kingdom</option>
+                    <option value="Australia">Australia</option>
+                    <option value="India">India</option>
+                    <option value="Ireland">Ireland</option>
+                    <option value="New Zealand">New Zealand</option>
+                    <option value="Singapore">Singapore</option>
+                    <option value="South Africa">South Africa</option>
+                    <option value="International">International / Worldwide</option>
+                </select>
+
+
+                <select id="type">
+                    <option value="All">All Scholarship Types</option>
+                    <option value="Merit-Based">Merit-Based</option>
+                    <option value="Need-Based">Need-Based</option>
+                    <option value="Essay-Based">Essay-Based</option>
+                    <option value="Academic">Academic Achievement</option>
+                    <option value="Leadership">Leadership</option>
+                    <option value="Community Service">Community Service</option>
+                    <option value="STEM">STEM</option>
+                    <option value="Law">Law / Legal Studies</option>
+                    <option value="Arts">Arts / Humanities</option>
+                    <option value="Athletic">Athletic</option>
+                </select>
+
+
+                <!-- Area of Interest -->
+                <select id="interest">
+                    <option value="All">All Areas of Interest</option>
+                    <option value="Criminal Law">Criminal Law</option>
+                    <option value="Civil Rights">Civil Rights / Human Rights</option>
+                    <option value="Constitutional Law">Constitutional Law</option>
+                    <option value="Environmental Law">Environmental Law</option>
+                    <option value="International Law">International Law</option>
+                    <option value="Corporate Law">Corporate Law</option>
+                    <option value="Immigration Law">Immigration Law</option>
+                    <option value="Public Policy">Public Policy</option>
+                    <option value="General Legal Studies">General Legal Studies</option>
+                    <option value="Other">Other Academic Interests</option>
+                </select>
+
+
+                <select id="format">
+                    <option value="All">All Award Amounts</option>
+                    <option value="Under $1,000">Under $1,000</option>
+                    <option value="$1,000-$5,000">$1,000 - $5,000</option>
+                    <option value="$5,000-$10,000">$5,000 - $10,000</option>
+                    <option value="$10,000+">$10,000+</option>
+                    <option value="Full Tuition">Full Tuition</option>
+                </select>
+
+            </div>
+
+        </section>
+
+
+
+        <p class="organization-count">
+            Scholarships found:
+            <span id="organizationCount">0</span>
+        </p>
+
+
+
+        <section class="organization-grid" id="organizationGrid">
+
+
+
+        </section>
+
+    </main>
+
+
+<footer class="site-footer">
+    <div class="footer-left">
+
+    <div class="footer-logo">
+        <img src="assets/logozoom.png">
+    </div>
+
+    <div class="footer-copyright">
+    <p>© 2026 all right reserved by Westchester Youths in Law.</p>
+    <p class="credit">Website designed and developed by Sagorika Biswas</p>
+    
+    </div>
+
+    </div>
+
+    <div class="footer-contact">
+    <p>westchester@youthsinlaw.org</p>
+    <p>Westchester County, NY, USA</p>
+    </div>
+</footer>
+
+</body>
+</html>

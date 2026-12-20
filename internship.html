@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    
+    <title>୨ৎ WYIL </title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+
+</head>
+<body>
+    <nav class = "navbar">
+        <a href = "" class="logo"> 
+            <img src="assets/logo.png"> </a>
+            <button class="menu" onclick="toggleMenu()">☰</button>
+    
+        <ul class ="nav-list" id="navList">
+            <li><a href= "main.html">Welcome</a></li>
+            <li><a href= "scholarship.html">Scholarships</a></li>
+            <li><a href= "internship.html">Internships</a></li>
+            <li><a href= "resources.html">Resources</a></li>
+        </ul>
+
+    </nav>
+
+    </header>
+
+     <main class="directory">
+
+        <section class="directory-intro">
+
+            <div class="directory-banner">
+                <h1>Internships</h1>
+
+                <p>
+                   Explore the database of legal internship below to see where this year can take you! Internship help you understand practical application of your knowledge, shadow those in your field, engage with like minded individuals, and much more.
+                </p>
+            </div>
+
+
+        </section>
+
+<section class="directory-filters">
+
+    <input
+        type="text"
+        id="search"
+        placeholder=" Start searching..."
+    >
+
+    <div class="filter-options">
+
+        <select id="grade">
+            <option value="All">All Grade Levels</option>
+            <option value="Middle School">Middle School</option>
+            <option value="9th Grade">9th Grade</option>
+            <option value="10th Grade">10th Grade</option>
+            <option value="11th Grade">11th Grade</option>
+            <option value="12th Grade">12th Grade</option>
+            <option value="Undergraduate">Undergraduate</option>
+            <option value="Graduate">Graduate</option>
+        </select>
+
+        <select id="status">
+            <option value="All">All Status</option>
+            <option value="Open">Open</option>
+            <option value="Closing Soon">Closing Soon</option>
+            <option value="Upcoming">Upcoming</option>
+            <option value="Closed">Closed</option>
+        </select>
+
+        <select id="country">
+            <option value="All">All Countries</option>
+            <option value="United States">United States</option>
+            <option value="Canada">Canada</option>
+            <option value="United Kingdom">United Kingdom</option>
+            <option value="Australia">Australia</option>
+            <option value="India">India</option>
+            <option value="Ireland">Ireland</option>
+            <option value="New Zealand">New Zealand</option>
+            <option value="Singapore">Singapore</option>
+            <option value="South Africa">South Africa</option>
+            <option value="International">International / Worldwide</option>
+        </select>
+
+
+        <select id="type">
+            <option value="All">All Internship Types</option>
+            <option value="Internship">Internships</option>
+            <option value="Summer Program">Summer Programs</option>
+            <option value="Fellowship">Fellowships</option>
+            <option value="Competition">Competitions / Moot Court</option>
+            <option value="Mentorship">Mentorship Programs</option>
+            <option value="Research">Research Opportunities</option>
+            <option value="Conference">Conferences / Events</option>
+        </select>
+
+
+        <select id="interest">
+            <option value="All">All Areas of Law</option>
+            <option value="Criminal Law">Criminal Law</option>
+            <option value="Civil Rights">Civil Rights / Human Rights</option>
+            <option value="Constitutional Law">Constitutional Law</option>
+            <option value="Environmental Law">Environmental Law</option>
+            <option value="International Law">International Law</option>
+            <option value="Corporate Law">Corporate Law</option>
+            <option value="Immigration Law">Immigration Law</option>
+            <option value="Public Policy">Public Policy</option>
+            <option value="General Legal Studies">General Legal Studies</option>
+        </select>
+
+        <select id="format">
+            <option value="All">All Formats</option>
+            <option value="Online">Fully Online</option>
+            <option value="In Person">In Person</option>
+            <option value="Hybrid">Hybrid</option>
+        </select>
+
+    </div>
+
+</section>
+
+<p class="organization-count">
+    Internships found:
+    <span id="organizationCount">0</span>
+</p>
+
+<section class="organization-grid" id="organizationGrid">
+
+</section>
+
+    </main>
+
+    
+</body>
+
+
+
+
+<footer class="site-footer">
+    <div class="footer-left">
+
+    <div class="footer-logo">
+        <img src="assets/logozoom.png">
+    </div>
+
+    <div class="footer-copyright">
+    <p>© 2026 all right reserved by Westchester Youths in Law.</p>
+    <p class="credit">Website designed and developed by Sagorika Biswas</p>
+    
+    </div>
+
+    </div>
+
+    <div class="footer-contact">
+    <p>westchester@youthsinlaw.org</p>
+    <p>Westchester County, NY, USA</p>
+    </div>
+</footer>
+
+</body>
+</html>
